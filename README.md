@@ -26,7 +26,6 @@ Instead of flat text stuck to your screen, NexaMC spawns double-sided 3D extrude
 ## Controls & Shortcuts
 
 * **Open Music Player:** Press your assigned NexaMC player keybind (usually `N` key) to open the search and playback menu.
-* **Toggle 3D Lyrics (`L` key):** Quickly turn the floating 3D world lyrics on or off at any time during gameplay.
 * **Open Settings (`[S]` button):** Click the `[S]` button in the top corner of the music player menu to open the scrollable settings window.
 
 ---
